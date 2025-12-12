@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spa de Mascotas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header>
+    <h1>Spa de Mascotas</h1>
+    <nav id="navBar" class="oculto">
+      <button data-seccion="seccion-inicio">Inicio</button>
+      <button data-seccion="seccion-registro">Registro</button>
+      <button data-seccion="seccion-agenda">Agenda</button>
+      <button data-seccion="seccion-catalogo">Catálogo</button>
+      <button id="btnLogout">Cerrar Sesión</button>
+    </nav>
+    <div id="btnIngresarContenedor">
+      <button id="btnIngresar" class="btn-principal">Ingresar</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- CREAR CUENTA -->
+    <section id="seccion-crear-cuenta" class="pantalla oculto">
+      <h2>Crear Cuenta</h2>
+      <div class="card">
+        <input type="email" id="regCorreo" placeholder="Correo" required>
+        <div class="pw-wrap">
+          <input type="password" id="regPassword" placeholder="Contraseña" required>
+          <button type="button" id="btnVerRegPassword">👁</button>
+        </div>
+        <button id="btnCrearCuenta">Crear Cuenta</button>
+        <p id="regMsg"></p>
+      </div>
+    </section>
+
+    <!-- LOGIN -->
+    <section id="seccion-login" class="pantalla oculto">
+      <h2>Iniciar Sesión</h2>
+      <div class="card">
+        <input type="email" id="loginCorreo" placeholder="Correo" required>
+        <div class="pw-wrap">
+          <input type="password" id="loginPassword" placeholder="Contraseña" required>
+          <button type="button" id="btnVerPassword">👁</button>
+        </div>
+        <button id="btnEntrar">Entrar</button>
+        <p id="loginError"></p>
+      </div>
+    </section>
+
+    <!-- INICIO -->
+    <section id="seccion-inicio" class="pantalla oculto">
+      <h2>Bienvenido al Spa de Mascotas</h2>
+      <p>Selecciona una opción del menú superior.</p>
+    </section>
+
+    <!-- REGISTRO -->
+    <section id="seccion-registro" class="pantalla oculto">
+      <h2>Registro Dueño y Mascota</h2>
+      <div class="card">
+        <input type="text" id="duenoNombre" placeholder="Nombre Dueño">
+        <input type="tel" id="duenoTelefono" placeholder="Teléfono">
+        <input type="email" id="duenoCorreo" placeholder="Correo">
+        <button id="btnGuardarDueno">Guardar Dueño</button>
+        <p id="infoRegistro"></p>
+      </div>
+    </section>
+
+    <!-- AGENDA -->
+    <section id="seccion-agenda" class="pantalla oculto">
+      <h2>Agenda de Servicios</h2>
+      <div class="card">
+        <input type="date" id="agendaFecha">
+        <input type="time" id="agendaHora">
+        <input type="text" id="agendaMascota" placeholder="Mascota">
+        <select id="agendaServicio">
+          <option value="">Seleccione Servicio</option>
+          <option value="Baño">Baño</option>
+          <option value="Corte">Corte</option>
+          <option value="Baño y Corte">Baño y Corte</option>
+        </select>
+        <button id="btnGuardarCita">Agendar</button>
+        <ul id="listaCitas"></ul>
+      </div>
+    </section>
+
+    <!-- CATALOGO -->
+    <section id="seccion-catalogo" class="pantalla oculto">
+      <h2>Catálogo de Productos</h2>
+      <div id="catalogo" class="catalogo-flex"></div>
+      <table id="tablaCarrito">
+        <thead><tr><th>Producto</th><th>Precio</th><th>Acción</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p>Subtotal: Bs <span id="subtotal">0.00</span></p>
+      <p>Total: Bs <span id="total">0.00</span></p>
+      <button id="btnVaciarCarrito">Vaciar Carrito</button>
+    </section>
+
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
+
+
+
+
+

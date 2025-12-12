@@ -1,0 +1,76 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #eef1f7;
+  text-align: center;
+}
+
+header {
+  background: #6d28d9;
+  color: white;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+nav button {
+  background: #10b981;
+  border: none;
+  padding: 8px 16px;
+  margin: 3px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+nav button:hover { opacity: 0.8; }
+
+#btnIngresar {
+  padding: 10px 20px;
+  font-size: 18px;
+  background: #f59e0b;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+#btnIngresar:hover { opacity: 0.85; }
+
+.pantalla { display: none; padding: 20px; }
+.pantalla.activo { display: block; }
+
+.card {
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  margin: 15px auto;
+  max-width:400px;
+  box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+.pw-wrap { display:flex; gap:5px; align-items:center; }
+
+.catalogo-flex {
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+  justify-content:center;
+}
+.item-catalogo {
+  width:140px;
+  background:white;
+  padding:10px;
+  border-radius:8px;
+  box-shadow:0 0 8px rgba(0,0,0,0.1);
+}
+.item-catalogo img {
+  width:100%;
+  border-radius:6px;
+}
+
+table { width:90%; margin:15px auto; border-collapse:collapse; }
+th, td { border:1px solid #ccc; padding:8px; text-align:center; }
